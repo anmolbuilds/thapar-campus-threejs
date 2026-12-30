@@ -42,44 +42,6 @@ Explore the Thapar Institute campus in Patiala in 3D, right in your browser. Wal
 | Zoom | Scroll | Pinch |
 | Open the map | `M` | Tap the small map |
 
-## Run it on your computer
-
-There is nothing to build. You need an internet connection, because Three.js loads from a CDN.
-
-```bash
-git clone https://github.com/anmolbuilds/thapar-campus-3d.git
-cd thapar-campus-3d
-python -m http.server 8000
-```
-
-Then open http://localhost:8000. Opening `index.html` directly will not work, because browsers block the game from loading its files that way.
-
-## Roadmap
-
-- [x] **Stage 1:** walkable campus on the real layout
-- [ ] **Stage 2:** correct building heights, colours and missing details
-- [ ] **Stage 3:** Main Block as the first realistic building, modelled from photos
-- [ ] **Stage 4:** the rest of the campus, zone by zone
-- [ ] **Stage 5:** quests, a few interiors and multiplayer
-
-## Project structure
-
-| File | What it does |
-| --- | --- |
-| `index.html` | Page, buttons and map screen |
-| `game.js` | Player, camera, controls, routes and time of day |
-| `world.js` | Builds the 3D campus from the data |
-| `campus.json` | Every building, road and place on campus |
-| `tools/build_campus.py` | Turns an OpenStreetMap export into `campus.json` |
-
-To correct a building, edit its line in `campus.json`. For example, change `"floors"`, or add `"color":"#c98a6b"`.
-
-To rebuild the data from a new map export (this replaces any edits made by hand):
-
-```bash
-python tools/build_campus.py map.osm
-```
-
 ## Credits
 
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the Open Database License (ODbL).
