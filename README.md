@@ -21,27 +21,6 @@ Explore the Thapar Institute campus in Patiala in 3D, right in your browser. Wal
 **Campus map with a route**
 ![Campus map showing a route to Main Block](docs/map.jpg)
 
-## What works now
-
-- The full campus, about 247 acres, with 159 buildings, roads, paths, sports grounds and the boundary wall
-- Third-person walking, running and cycling, with collisions
-- A searchable map of 83 places, with routes drawn on the ground and fast travel
-- Places to discover as you explore
-- Time of day, from morning to night, with lit windows and street lamps
-- Other students walking around campus
-- Keyboard, mouse and touch controls
-
-## Controls
-
-| Action | Keyboard and mouse | Touch |
-| --- | --- | --- |
-| Move | `W` `A` `S` `D` or arrow keys | On-screen circle |
-| Run | Hold `Shift` | **Run** button |
-| Cycle | `C` | **Cycle** button |
-| Look around | Drag | Drag |
-| Zoom | Scroll | Pinch |
-| Open the map | `M` | Tap the small map |
-
 ## Credits
 
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the Open Database License (ODbL).
