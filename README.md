@@ -1,4 +1,4 @@
-# Thapar Campus 3D
+# Thapar University Campus 3D
 
 ![Status: in progress](https://img.shields.io/badge/status-in%20progress-orange)
 ![Stage 1 of 5](https://img.shields.io/badge/stage-1%20of%205-a8391f)
